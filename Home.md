@@ -23,7 +23,7 @@ These are all classic assembly instructions. Nothing fancy,just enough primitive
 The Easy assembler is intentionally simple and kinda restrictive but not in a bad way. It’s more about enforcing structure than limiting what you can do.  
 
 For example:  
-If you’re using load/store with a bss-type data structure, r10 acts as your pointer.  
+If you’re using load/store with a bss or data structure, r10 acts as your pointer.  
 
 Also, all instructions are reversed compared to typical CISC-style assembly. For example:  
 mov value, register  
