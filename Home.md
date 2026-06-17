@@ -1,7 +1,7 @@
 # Easy
   
 Easy is a super stripped-down processor architecture. 
-It’s loosely based on RISC, but simplified even further, basically giving you a small set of core instructions and expecting you to build more complex stuff on top of them.  
+It’s simplified even further, basically giving you a small set of core instructions and expecting you to build more complex stuff on top of them.  
   
 # How do you use it?  
   
@@ -29,10 +29,3 @@ The VM is open-source, so you can extend it however you want. But if you’re th
 Check out the examples folder in the GitHub repo, go through the code and see how things are done. Since there’s basically no hard limit on what you can build, we started with simple stuff to explore and test features.  
   
 That said, you can just jump in and start writing your own code too, that’s honestly one of the best ways to get the hang of it.  
-  
-# What does the output (binary code) look like?
-  
-The assembler doesn’t really follow the order you write your code in. It reorganizes everything based on its own internal structure.
-  
-The Easy assembler outputs things in this order:  
-<img width="408" height="426" alt="easyfile" src="https://github.com/user-attachments/assets/e16a4cb7-babd-4413-9f32-b80957d9af4d" />
