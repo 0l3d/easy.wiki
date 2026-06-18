@@ -20,8 +20,7 @@ These are all classic assembly instructions. Nothing fancy,just enough primitive
 
 # Easy Assembly register count 
   
-It’s 30 in the default/classic setup, but you’re free to tweak the code and add more if you need them.  
-
+It’s 30 in the default/classic setup.  
 Also, Easy got two private register, nothing change them without an SL0 working software and instructions.
 
 `SYSCALL_DECODER_POSITION -> Can changeable by Kernel for decoder function but cant changeable like normal register, usage: ssdp label`
