@@ -11,7 +11,7 @@ Using the Easy64 emulator, you can basically port Easy anywhere as a VM that rea
 # Easy Assembly Guide
   
 Easy Assembly is pretty minimal. The instruction set looks like this:  
-`mov, add, sub, mul, div, and, or, xor, nop, not, shl, shr, jmp, je, jne, jl, jg, cmp, call, ret, push, pop, hlt, inc, dec, load, store, entry, syscall, ssdp, csl`.
+`mov, add, sub, mul, div, and, or, xor, nop, not, shl, shr, jmp, je, jne, jl, jg, cmp, call, ret, push, pop, hlt, inc, dec, load, store, entry, syscall, ssdp, csl, info`.
   
 The Easy64 emulator adds a couple extra instructions to make emulation practical:  
 `import, print`.  
